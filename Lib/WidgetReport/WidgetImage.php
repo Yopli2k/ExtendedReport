@@ -21,6 +21,7 @@ namespace FacturaScripts\Plugins\ExtendedReport\Lib\WidgetReport;
 
 use Cezpdf;
 use Exception;
+use FacturaScripts\Core\Tools;
 use Throwable;
 
 /**
@@ -30,8 +31,6 @@ use Throwable;
  */
 class WidgetImage extends WidgetItem
 {
-    private const THUMBNAIL_PATH = '/MyFiles/Tmp/Thumbnails/';
-
     /**
      * Image align.
      * Default center.
@@ -124,26 +123,21 @@ class WidgetImage extends WidgetItem
      */
     protected function convertToPng(string $file): string
     {
-        if (false === file_exists(FS_FOLDER . self::THUMBNAIL_PATH)) {
-            mkdir(FS_FOLDER . self::THUMBNAIL_PATH, 0755, true);
-        }
-
-        $newFile = self::THUMBNAIL_PATH . pathinfo($file, PATHINFO_FILENAME) . '_webp.png';
-        if (file_exists(FS_FOLDER . $newFile)) {
-            return FS_FOLDER . $newFile;
+        $newFile = $this->thumbnailFolder() . DIRECTORY_SEPARATOR . pathinfo($file, PATHINFO_FILENAME) . '_webp.png';
+        if (file_exists($newFile)) {
+            return $newFile;
         }
 
         try {
             $image = imagecreatefromstring(file_get_contents($file));
             imagealphablending($image, false);
             imagesavealpha($image, true);
-            imagepng($image, FS_FOLDER . $newFile);
-            imagedestroy($image);
+            imagepng($image, $newFile);
         } catch (Throwable $th) {
             return '';
         }
 
-        return FS_FOLDER . $newFile;
+        return $newFile;
     }
 
     /**
@@ -157,10 +151,6 @@ class WidgetImage extends WidgetItem
      */
     protected function getThumbnail(string $file, int $width, int $height): string
     {
-        if (false === file_exists(FS_FOLDER . self::THUMBNAIL_PATH)) {
-            mkdir(FS_FOLDER . self::THUMBNAIL_PATH, 0755, true);
-        }
-
         $ext = strtolower(pathinfo($file, PATHINFO_EXTENSION));
         if (false === in_array($ext, ['gif', 'jpeg', 'jpg', 'png', 'webp'])) {
             return '';
@@ -171,9 +161,9 @@ class WidgetImage extends WidgetItem
         $suffix = ($ext === 'webp') ? '_webp' : '';
 
         $thumbName = pathinfo($file, PATHINFO_FILENAME) . $suffix . '_' . $width . 'x' . $height . '.' . $target;
-        $thumbFile = self::THUMBNAIL_PATH . $thumbName;
-        if (file_exists(FS_FOLDER . $thumbFile)) {
-            return FS_FOLDER . $thumbFile;
+        $thumbFile = $this->thumbnailFolder() . DIRECTORY_SEPARATOR . $thumbName;
+        if (file_exists($thumbFile)) {
+            return $thumbFile;
         }
 
         try {
@@ -193,25 +183,22 @@ class WidgetImage extends WidgetItem
             switch ($target) {
                 case 'jpg':
                 case 'jpeg':
-                    imagejpeg($thumb, FS_FOLDER . $thumbFile, 90);
+                    imagejpeg($thumb, $thumbFile, 90);
                     break;
 
                 case 'png':
-                    imagepng($thumb, FS_FOLDER . $thumbFile);
+                    imagepng($thumb, $thumbFile);
                     break;
 
                 case 'gif':
-                    imagegif($thumb, FS_FOLDER . $thumbFile);
+                    imagegif($thumb, $thumbFile);
                     break;
             }
-
-            imagedestroy($image);
-            imagedestroy($thumb);
         } catch (Throwable $th) {
             return '';
         }
 
-        return FS_FOLDER . $thumbFile;
+        return $thumbFile;
     }
 
     /**
@@ -277,5 +264,17 @@ class WidgetImage extends WidgetItem
         imagesavealpha($image, true);
         $transparent = imagecolorallocatealpha($image, 255, 255, 255, 127);
         imagefilledrectangle($image, 0, 0, $width, $height, $transparent);
+    }
+
+    /**
+     * Return the folder where the thumbnails are stored, creating it if it does not exist.
+     *
+     * @return string
+     */
+    private function thumbnailFolder(): string
+    {
+        $folder = Tools::folder('MyFiles', 'Tmp', 'Thumbnails');
+        Tools::folderCheckOrCreate($folder);
+        return $folder;
     }
 }

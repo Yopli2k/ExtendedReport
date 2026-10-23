@@ -1,7 +1,7 @@
 <?php
 /**
  * This file is part of ExtendedReport plugin for FacturaScripts.
- * FacturaScripts Copyright (C) 2015-2025 Carlos Garcia Gomez <carlos@facturascripts.com>
+ * FacturaScripts Copyright (C) 2015-2026 Carlos Garcia Gomez <carlos@facturascripts.com>
  * ExtendedReport Copyright (C) 2021-2025 Jose Antonio Cuello Principal <yopli2000@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
@@ -61,10 +61,9 @@ abstract class ItemLoadEngine
      */
     protected static function loadXML($folder, $name): bool|array
     {
-        // TODO: Set final folder with templates
-        $fileName = FS_FOLDER . '/Dinamic/XMLView/' . $folder . '/' . $name . '.xml';
+        $fileName = Tools::folder('Dinamic', 'XMLView', $folder, $name . '.xml');
         if (FS_DEBUG && !file_exists($fileName)) {
-            $fileName = FS_FOLDER . '/Core/XMLView/' . $folder . '/' . $name . '.xml';
+            $fileName = Tools::folder('Core', 'XMLView', $folder, $name . '.xml');
         }
 
         if (!file_exists($fileName)) {

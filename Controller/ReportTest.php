@@ -23,7 +23,6 @@ use FacturaScripts\Core\Base\Controller;
 use FacturaScripts\Core\Base\ControllerPermissions;
 use FacturaScripts\Core\KernelException;
 use FacturaScripts\Core\Response;
-use FacturaScripts\Dinamic\Model\Empresa;
 use FacturaScripts\Dinamic\Model\User;
 use FacturaScripts\Plugins\ExtendedReport\Lib\ExtendedReport\HtmlTemplate;
 use FacturaScripts\Plugins\ExtendedReport\Lib\ExtendedReport\PDFTemplate;
@@ -36,13 +35,6 @@ use FacturaScripts\Plugins\ExtendedReport\Model\Report\TestReport;
  */
 class ReportTest extends Controller
 {
-    /**
-     * Selected company.
-     *
-     * @var Empresa
-     */
-    public $empresa;
-
     /**
      * URL of the endpoint that returns the PDF version of the report.
      * Read by the ReportHtmlViewer template to print the real PDF instead of the browser's own print.
@@ -70,7 +62,8 @@ class ReportTest extends Controller
      * @param string $className
      * @param string $uri
      */
-    public function __construct(string $className, string $uri = '') {
+    public function __construct(string $className, string $uri = '')
+    {
         parent::__construct($className, $uri);
         $this->model = new TestReport();
     }
@@ -86,12 +79,13 @@ class ReportTest extends Controller
         $pageData['title'] = 'report-test';
         $pageData['icon'] = 'fa-solid fa-print';
         $pageData['menu'] = 'admin';
-        $pageData['showonmenu'] = true;         // change to false for production version.
+        $pageData['showonmenu'] = FS_DEBUG;
         return $pageData;
     }
 
     /**
      * Runs the controller's private logic.
+     * Out of debug mode, only administrators can access this test page.
      *
      * @param Response $response
      * @param User $user

@@ -1,7 +1,7 @@
 <?php
 /**
  * This file is part of ExtendedReport plugin for FacturaScripts.
- * FacturaScripts Copyright (C) 2015-2025 Carlos Garcia Gomez <carlos@facturascripts.com>
+ * FacturaScripts Copyright (C) 2015-2026 Carlos Garcia Gomez <carlos@facturascripts.com>
  * ExtendedReport Copyright (C) 2021-2025 Jose Antonio Cuello Principal <yopli2000@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
@@ -20,6 +20,7 @@
 namespace FacturaScripts\Plugins\ExtendedReport\Lib\ExtendedReport;
 
 use Cezpdf;
+use FacturaScripts\Core\Tools;
 use FacturaScripts\Plugins\ExtendedReport\Lib\WidgetReport\GroupItem;
 
 /**
@@ -61,7 +62,7 @@ class PDFTemplate extends ExportTemplate
         }
 
         $this->pdf = new Cezpdf($this->config->page['type'], $this->config->page['orientation']);
-        $this->pdf->tempPath = FS_FOLDER . '/MyFiles/Cache';
+        $this->pdf->tempPath = Tools::folder('MyFiles', 'Cache');
         $this->pdf->selectFont($this->config->font['type']);
         $this->pdf->addInfo('Creator', 'ExtendedReport for FacturaScripts');
         $this->pdf->addInfo('Producer', 'ExtendedReport');

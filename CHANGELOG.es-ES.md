@@ -7,6 +7,8 @@ Todos los cambios notables en este proyecto se documentarán en este archivo.
 ### Nuevas funcionalidades y mejoras
 
 - Refactorizado el código para el core 2026.
+- Revisado y actualizado el código para el core 2026.7.
+- La pantalla de pruebas de informes (`ReportTest`) solo aparece en el menú si la instalación está en modo debug. Fuera del modo debug solo pueden abrirla los administradores.
 
 ### Corrección de errores
 
@@ -15,6 +17,7 @@ Todos los cambios notables en este proyecto se documentarán en este archivo.
 - Corregido el widget `image` con `resize="true"`: la llamada interna a la generación de la miniatura pasaba un parámetro de más y provocaba un error fatal.
 - Corregido el widget `imageproduct` con `resize="false"`: se pasaba la referencia del producto en lugar de la ruta del archivo, por lo que la imagen no llegaba a dibujarse nunca.
 - Las miniaturas en PNG conservan el canal alfa. Antes la transparencia se rellenaba de negro al redimensionar.
+- Corregida la imagen del widget `imageproduct`: ahora usa la imagen de la variante y, si no tiene, la general del producto, siempre la primera según el orden de la ficha. En PostgreSQL se mostraba la imagen general aunque la variante tuviera la suya.
 
 ## [2.12] - 2026-07-09
 

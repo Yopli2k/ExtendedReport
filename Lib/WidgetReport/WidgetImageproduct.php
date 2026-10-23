@@ -1,7 +1,7 @@
 <?php
 /**
  * This file is part of ExtendedReport plugin for FacturaScripts.
- * FacturaScripts Copyright (C) 2015-2025 Carlos Garcia Gomez <carlos@facturascripts.com>
+ * FacturaScripts Copyright (C) 2015-2026 Carlos Garcia Gomez <carlos@facturascripts.com>
  * ExtendedReport Copyright (C) 2021-2025 Jose Antonio Cuello Principal <yopli2000@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
@@ -78,15 +78,22 @@ class WidgetImageproduct extends WidgetImage
             return new ProductoImagen();
         }
 
+        // first the image of the variant, and if it has none, the general image of the product
         $productImage = new ProductoImagen();
+        $order = ['orden' => 'ASC', 'id' => 'ASC'];
         $where = [
             Where::eq('idproducto', $variant->idproducto),
-            Where::sub([
-                Where::eq('referencia', $variant->referencia),
-                Where::orIsNull('referencia'),
-            ]),
+            Where::eq('referencia', $variant->referencia),
         ];
-        $productImage->loadWhere($where, ['referencia' => 'DESC']);
+        if ($productImage->loadWhere($where, $order)) {
+            return $productImage;
+        }
+
+        $where = [
+            Where::eq('idproducto', $variant->idproducto),
+            Where::isNull('referencia'),
+        ];
+        $productImage->loadWhere($where, $order);
         return $productImage;
     }
 }

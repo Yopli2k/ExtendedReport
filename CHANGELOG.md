@@ -7,6 +7,8 @@ All significant changes to this project will be documented in this file.
 ### New Features and Improvements
 
 - Refactored the code for core 2026.
+- Reviewed and updated the code for core 2026.7.
+- The report test page (`ReportTest`) is only shown in the menu when the installation is in debug mode. Outside debug mode only administrators can open it.
 
 ### Bug Fixes
 
@@ -15,6 +17,7 @@ All significant changes to this project will be documented in this file.
 - Fixed the `image` widget with `resize="true"`: the internal call that generates the thumbnail passed one argument too many and raised a fatal error.
 - Fixed the `imageproduct` widget with `resize="false"`: the product reference was passed instead of the file path, so the image was never drawn.
 - PNG thumbnails now keep the alpha channel. Transparency was previously filled with black when resizing.
+- Fixed the image of the `imageproduct` widget: it now uses the variant image and, if there is none, the general product image, always the first one according to the product order. On PostgreSQL the general image was shown even when the variant had its own.
 
 ## [2.12] - 2026-07-09
 
