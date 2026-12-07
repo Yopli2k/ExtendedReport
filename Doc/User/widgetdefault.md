@@ -48,7 +48,7 @@ El motor incrementa automáticamente el contador de página cada vez que crea un
 
 ### Datos adicionales de contexto
 
-Si has pasado objetos extra al construir la plantilla (ver **[28 - Datos adicionales](28-datos-adicionales.md)**), accedes a ellos por el nombre de clave que usaste:
+Si has pasado objetos extra al construir la plantilla (ver **[28 - Datos adicionales](pasar-datos-adicionales-al-informe.md)**), accedes a ellos por el nombre de clave que usaste:
 
 ```xml
 <!-- propiedad directa -->

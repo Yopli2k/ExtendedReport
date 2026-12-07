@@ -24,7 +24,7 @@ El motor llama internamente al método `process()` del widget por cada fila del 
 Esto significa que:
 - El widget `calculated` **debe estar en una banda `footer`** para funcionar correctamente.
 - El `fieldname` que se indica es el campo del registro del que se extrae el valor a acumular.
-- En informes con **ruptura de subgrupo**, los totales del subgrupo se **reinician automáticamente** (`reset()`) tras pintar cada pie de subgrupo, de modo que cada bloque muestra sus propios subtotales. Ver **[20 - Ruptura de subgrupos](20-ruptura-subgrupos.md)**.
+- En informes con **ruptura de subgrupo**, los totales del subgrupo se **reinician automáticamente** (`reset()`) tras pintar cada pie de subgrupo, de modo que cada bloque muestra sus propios subtotales. Ver **[20 - Ruptura de subgrupos](rupturas-de-secuencia.md)**.
 
 
 ## 📌 Ejemplos
@@ -78,4 +78,4 @@ En el visor HTML, un total del pie puede mostrarse también como una **tarjeta d
 </column>
 ```
 
-Ver **[22 - Áreas meta y cards](22-areas-meta-cards.md)** para más detalles.
+Ver **[22 - Áreas meta y cards](definicion-de-las-areas-especiales.md)** para más detalles.

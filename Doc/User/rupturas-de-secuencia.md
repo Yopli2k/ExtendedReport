@@ -100,4 +100,4 @@ Por defecto, una ruptura no fuerza un salto de página: el siguiente bloque cont
 $template->setRenderCfgValue('pageBreakOnRupture', true);
 ```
 
-Ver **[32 - Configuración de render](32-configuracion-render.md)**.
+Ver **[32 - Configuración de render](tecnico-configuraciones.md)**.

@@ -109,6 +109,6 @@ $model->fechaHasta = '2025-12-31';
 $model->loadData();
 ```
 
-- El array `$data` debe contener los registros en el orden en que quieres que aparezcan en el informe. Si usas rupturas de subgrupo, **el orden es obligatorio**: los datos deben estar ordenados por el campo de ruptura (ver **[20 - Ruptura de subgrupos](20-ruptura-subgrupos.md)**).
+- El array `$data` debe contener los registros en el orden en que quieres que aparezcan en el informe. Si usas rupturas de subgrupo, **el orden es obligatorio**: los datos deben estar ordenados por el campo de ruptura (ver **[20 - Ruptura de subgrupos](../User/rupturas-de-secuencia.md)**).
 
 - `$dataBase` está disponible para consultas SQL directas, pero también puedes usar los modelos de FacturaScripts (`Where`, `all()`, `select()`) para obtener los datos si lo prefieres.

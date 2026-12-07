@@ -5,13 +5,13 @@ Todas las clases de widget viven en `Lib/WidgetReport/` del plugin.
 
 ## 🗂️ Tipos de widget disponibles
 
-- **`label`**: texto fijo o variable. Es el más utilizado. Ver **[11 - Widget label](11-widget-label.md)**.
-- **`default`**: datos del sistema (empresa, usuario, fecha, hora, página). Ver **[12 - Widget default](12-widget-default.md)**.
-- **`number`**: valores numéricos con formato (decimales, separadores, divisa, iconos). Ver **[13 - Widget number](13-widget-number.md)**.
-- **`calculated`**: totales acumulados en el pie (`sum`, `count`, `avg`, `min`, `max`). Ver **[14 - Widget calculated](14-widget-calculated.md)**.
-- **`line`**: líneas separadoras y rectángulos. Ver **[15 - Widget line](15-widget-line.md)**.
-- **`image`**: imagen desde ruta de archivo. Ver **[16 - Widget image](16-widget-image.md)**.
-- **`imageproduct`**: imagen de un producto a partir de su referencia. Ver **[16 - Widget image](16-widget-image.md)**.
+- **`label`**: texto fijo o variable. Es el más utilizado. Ver **[11 - Widget label](widgetlabel.md)**.
+- **`default`**: datos del sistema (empresa, usuario, fecha, hora, página). Ver **[12 - Widget default](widgetdefault.md)**.
+- **`number`**: valores numéricos con formato (decimales, separadores, divisa, iconos). Ver **[13 - Widget number](widgetnumber.md)**.
+- **`calculated`**: totales acumulados en el pie (`sum`, `count`, `avg`, `min`, `max`). Ver **[14 - Widget calculated](widgetcalculate.md)**.
+- **`line`**: líneas separadoras y rectángulos. Ver **[15 - Widget line](widgetline.md)**.
+- **`image`**: imagen desde ruta de archivo. Ver **[16 - Widget image](widgetimage.md)**.
+- **`imageproduct`**: imagen de un producto a partir de su referencia. Ver **[16 - Widget image](widgetimage.md)**.
 
 
 ## 🔧 Atributos comunes a todos los widgets
@@ -21,8 +21,8 @@ Todas las clases de widget viven en `Lib/WidgetReport/` del plugin.
 - **`fieldname`**: nombre del campo del dato cuyo valor se muestra. Ver resolución de `fieldname` más abajo.
 - **`color`**: color del texto o trazo. Por defecto `black`. Ver lista de colores más abajo.
 - **`class`**: clases CSS adicionales para la salida **HTML** únicamente. Permite usar utilidades de Bootstrap (por ejemplo `class="h5"` o `class="text-muted"`). El PDF ignora este atributo.
-- **`title`**: título de la tarjeta resumen cuando la columna usa `area="cards"`. Solo HTML. Ver **[22 - Áreas meta y cards](22-areas-meta-cards.md)**.
-- **`cardcolor`**: color contextual de Bootstrap para la tarjeta resumen. Solo HTML. Ver **[22 - Áreas meta y cards](22-areas-meta-cards.md)**.
+- **`title`**: título de la tarjeta resumen cuando la columna usa `area="cards"`. Solo HTML. Ver **[22 - Áreas meta y cards](definicion-de-las-areas-especiales.md)**.
+- **`cardcolor`**: color contextual de Bootstrap para la tarjeta resumen. Solo HTML. Ver **[22 - Áreas meta y cards](definicion-de-las-areas-especiales.md)**.
 
 
 ## 🎨 Colores disponibles

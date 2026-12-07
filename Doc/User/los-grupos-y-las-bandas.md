@@ -16,7 +16,7 @@ Atributos:
 </group>
 ```
 
-Un grupo también puede contener otro `<group>` en lugar de un `<detail>`, lo que crea un **subgrupo con ruptura**. Ver **[20 - Ruptura de subgrupos](20-ruptura-subgrupos.md)**.
+Un grupo también puede contener otro `<group>` en lugar de un `<detail>`, lo que crea un **subgrupo con ruptura**. Ver **[20 - Ruptura de subgrupos](rupturas-de-secuencia.md)**.
 
 
 ## 🗂️ Las tres bandas
@@ -50,8 +50,8 @@ Atributo adicional:
 Se repite una vez por cada fila del dataset. Es la única banda que acepta el campo de ruptura de subgrupo.
 
 Atributos adicionales:
-- **`fieldname`**: nombre del campo que provoca la **ruptura de subgrupo** cuando su valor cambia entre filas consecutivas. Ver **[20 - Ruptura de subgrupos](20-ruptura-subgrupos.md)**.
-- **`subrows`**: número de subfilas visuales que componen cada fila en el **visor HTML** (por defecto `1`). Útil para informes con varias líneas apiladas por registro. Ver **[21 - Informes multilinea](21-multilinea.md)**.
+- **`fieldname`**: nombre del campo que provoca la **ruptura de subgrupo** cuando su valor cambia entre filas consecutivas. Ver **[20 - Ruptura de subgrupos](rupturas-de-secuencia.md)**.
+- **`subrows`**: número de subfilas visuales que componen cada fila en el **visor HTML** (por defecto `1`). Útil para informes con varias líneas apiladas por registro. Ver **[21 - Informes multilinea](datos-multilinea.md)**.
 
 ```xml
 <detail height="20">

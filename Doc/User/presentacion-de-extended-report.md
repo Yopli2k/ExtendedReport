@@ -68,6 +68,6 @@ TuPlugin/
 ```
 
 Consulta los siguientes documentos para ir construyendo cada pieza:
-- **[02 - Guía rápida](02-guia-rapida.md)**: de cero a un informe funcionando.
-- **[03 - El modelo de datos](03-modelo-de-datos.md)**: cómo crear y estructurar `ModelReport`.
-- **[04 - El diseño XML](04-diseno-xml.md)**: estructura del archivo XML del informe.
+- **[02 - Guía rápida](guia-rapida-con-extended-report.md)**: de cero a un informe funcionando.
+- **[03 - El modelo de datos](el-modelo-de-datos.md)**: cómo crear y estructurar `ModelReport`.
+- **[04 - El diseño XML](el-diseno-en-xml.md)**: estructura del archivo XML del informe.

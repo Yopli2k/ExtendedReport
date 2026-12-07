@@ -6,12 +6,12 @@
 El motor HTML traduce las bandas del XML a elementos HTML de la siguiente forma:
 
 - **`header`** (columnas sin `area`): se convierte en las cabeceras de columna de la tabla (`<thead>` con `<th>`).
-- **`header`** (columnas con `area="meta"`): se extraen y se muestran en un bloque informativo sobre la tabla (empresa, usuario, fecha, filtros…). Ver **[22 - Áreas meta y cards](22-areas-meta-cards.md)**.
+- **`header`** (columnas con `area="meta"`): se extraen y se muestran en un bloque informativo sobre la tabla (empresa, usuario, fecha, filtros…). Ver **[22 - Áreas meta y cards](definicion-de-las-areas-especiales.md)**.
 - **`detail`**: se convierte en las filas de datos de la tabla (`<tbody>` con `<td>`).
 - **Cabeceras de subgrupo** (ruptura): aparecen como filas resaltadas (`<th class="table-active">`) dentro del cuerpo.
 - **Pies de subgrupo** (subtotales): aparecen como filas resaltadas (`<td class="table-active">`) dentro del cuerpo.
 - **`footer`**: se convierte en la fila de totales al pie de la tabla (`<tfoot>` en negrita).
-- **`footer`** (columnas con `area="cards"`): aparecen también como tarjetas de resumen sobre la tabla. Ver **[22 - Áreas meta y cards](22-areas-meta-cards.md)**.
+- **`footer`** (columnas con `area="cards"`): aparecen también como tarjetas de resumen sobre la tabla. Ver **[22 - Áreas meta y cards](definicion-de-las-areas-especiales.md)**.
 
 Los widgets `line` se descartan: la tabla HTML ya tiene sus propios bordes. Las columnas con `hideonview="true"` también se descartan.
 

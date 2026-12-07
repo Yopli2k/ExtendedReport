@@ -37,13 +37,13 @@ Un informe tiene siempre al menos un `group`. El `config` es opcional pero recom
 ## 🏷️ Etiquetas principales
 
 - **`report`**: etiqueta raíz. No tiene atributos.
-- **`config`**: configuración global del informe. Ver **[05 - La etiqueta config](05-config.md)**.
-- **`group`**: agrupa las bandas de una sección del informe. Tiene el atributo obligatorio `name`. Ver **[06 - Grupos y bandas](06-grupos-y-bandas.md)**.
+- **`config`**: configuración global del informe. Ver **[05 - La etiqueta config](la-etiqueta-config.md)**.
+- **`group`**: agrupa las bandas de una sección del informe. Tiene el atributo obligatorio `name`. Ver **[06 - Grupos y bandas](los-grupos-y-las-bandas.md)**.
 - **`header`**: banda de cabecera del grupo. Se pinta al inicio y en cada nueva página.
 - **`detail`**: banda de detalle. Se repite una vez por cada fila del dataset.
 - **`footer`**: banda de pie del grupo. Se pinta al final y al pie de cada página.
-- **`column`**: celda posicionada dentro de una banda. Contiene exactamente un `widget`. Ver **[07 - La etiqueta column](07-column.md)**.
-- **`widget`**: el contenido que se dibuja dentro de la columna. Ver **[10 - Widgets](10-widgets-introduccion.md)**.
+- **`column`**: celda posicionada dentro de una banda. Contiene exactamente un `widget`. Ver **[07 - La etiqueta column](la-etiqueta-column.md)**.
+- **`widget`**: el contenido que se dibuja dentro de la columna. Ver **[10 - Widgets](introduccion-a-los-widgets.md)**.
 
 
 ## 📄 Ejemplo completo mínimo

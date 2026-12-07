@@ -1,0 +1,271 @@
+{
+    "User": {
+        "presentacion-de-extended-report.md": {
+            "title": "Presentación de Extended Report",
+            "title_short": "Presentación de Extended Report",
+            "permalink": "presentacion-de-extended-report",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 3122
+        },
+        "guia-rapida-con-extended-report.md": {
+            "title": "Guía Rápida con Extended Report",
+            "title_short": "Guía Rápida con Extended Report",
+            "permalink": "guia-rapida-con-extended-report",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 3123
+        },
+        "el-modelo-de-datos.md": {
+            "title": "El modelo de datos",
+            "title_short": "El modelo de datos",
+            "permalink": "el-modelo-de-datos",
+            "ordernum": 300,
+            "visibility": true,
+            "idpublication": 3124
+        },
+        "el-diseno-en-xml.md": {
+            "title": "El diseño en XML",
+            "title_short": "El diseño en XML",
+            "permalink": "el-diseno-en-xml",
+            "ordernum": 400,
+            "visibility": true,
+            "idpublication": 3125
+        },
+        "la-etiqueta-config.md": {
+            "title": "La etiqueta Config",
+            "title_short": "La etiqueta Config",
+            "permalink": "la-etiqueta-config",
+            "parent": "el-diseno-en-xml.md",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 3126
+        },
+        "la-etiqueta-column.md": {
+            "title": "La etiqueta Column",
+            "title_short": "La etiqueta Column",
+            "permalink": "la-etiqueta-column",
+            "parent": "el-diseno-en-xml.md",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 3128
+        },
+        "visibilidad-de-las-columnas.md": {
+            "title": "Visibilidad de las columnas",
+            "title_short": "Visibilidad de las columnas",
+            "permalink": "visibilidad-de-las-columnas",
+            "parent": "la-etiqueta-column.md",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 3139
+        },
+        "definicion-de-las-areas-especiales.md": {
+            "title": "Definición de las áreas especiales",
+            "title_short": "Definición de las áreas especiales",
+            "permalink": "definicion-de-las-areas-especiales",
+            "parent": "la-etiqueta-column.md",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 3138
+        },
+        "introduccion-a-los-widgets.md": {
+            "title": "Introducción a los Widgets",
+            "title_short": "Introducción a los Widgets",
+            "permalink": "introduccion-a-los-widgets",
+            "parent": "el-diseno-en-xml.md",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 3129
+        },
+        "widgetlabel.md": {
+            "title": "WidgetLabel",
+            "title_short": "WidgetLabel",
+            "permalink": "widgetlabel",
+            "parent": "introduccion-a-los-widgets.md",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 3130
+        },
+        "widgetdefault.md": {
+            "title": "WidgetDefault",
+            "title_short": "WidgetDefault",
+            "permalink": "widgetdefault",
+            "parent": "introduccion-a-los-widgets.md",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 3131
+        },
+        "widgetnumber.md": {
+            "title": "WidgetNumber",
+            "title_short": "WidgetNumber",
+            "permalink": "widgetnumber",
+            "parent": "introduccion-a-los-widgets.md",
+            "ordernum": 300,
+            "visibility": true,
+            "idpublication": 3132
+        },
+        "widgetcalculate.md": {
+            "title": "WidgetCalculate",
+            "title_short": "WidgetCalculate",
+            "permalink": "widgetcalculate",
+            "parent": "introduccion-a-los-widgets.md",
+            "ordernum": 400,
+            "visibility": true,
+            "idpublication": 3133
+        },
+        "widgetline.md": {
+            "title": "WidgetLine",
+            "title_short": "WidgetLine",
+            "permalink": "widgetline",
+            "parent": "introduccion-a-los-widgets.md",
+            "ordernum": 500,
+            "visibility": true,
+            "idpublication": 3134
+        },
+        "widgetimage.md": {
+            "title": "WidgetImage",
+            "title_short": "WidgetImage",
+            "permalink": "widgetimage",
+            "parent": "introduccion-a-los-widgets.md",
+            "ordernum": 600,
+            "visibility": true,
+            "idpublication": 3135
+        },
+        "los-grupos-y-las-bandas.md": {
+            "title": "Los grupos y las bandas",
+            "title_short": "Los grupos y las bandas",
+            "permalink": "los-grupos-y-las-bandas",
+            "parent": "el-diseno-en-xml.md",
+            "ordernum": 600,
+            "visibility": true,
+            "idpublication": 3127
+        },
+        "datos-multilinea.md": {
+            "title": "Datos multilínea",
+            "title_short": "Datos multilínea",
+            "permalink": "datos-multilinea",
+            "parent": "los-grupos-y-las-bandas.md",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 3137
+        },
+        "rupturas-de-secuencia.md": {
+            "title": "Rupturas de secuencia",
+            "title_short": "Rupturas de secuencia",
+            "permalink": "rupturas-de-secuencia",
+            "parent": "los-grupos-y-las-bandas.md",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 3136
+        },
+        "generar-un-pdf.md": {
+            "title": "Generar un PDF",
+            "title_short": "Generar un PDF",
+            "permalink": "generar-un-pdf",
+            "ordernum": 500,
+            "visibility": true,
+            "idpublication": 3140
+        },
+        "exportar-a-csv.md": {
+            "title": "Exportar a CSV",
+            "title_short": "Exportar a CSV",
+            "permalink": "exportar-a-csv",
+            "ordernum": 600,
+            "visibility": true,
+            "idpublication": 3141
+        },
+        "visor-html.md": {
+            "title": "Visor HTML",
+            "title_short": "Visor HTML",
+            "permalink": "visor-html",
+            "ordernum": 700,
+            "visibility": true,
+            "idpublication": 3142
+        },
+        "pasar-datos-adicionales-al-informe.md": {
+            "title": "Pasar datos adicionales al informe",
+            "title_short": "Pasar datos adicionales al informe",
+            "permalink": "pasar-datos-adicionales-al-informe",
+            "ordernum": 800,
+            "visibility": true,
+            "idpublication": 3143
+        },
+        "tecnico-arquitectura.md": {
+            "title": "Técnico: Arquitectura",
+            "title_short": "Técnico: Arquitectura",
+            "permalink": "tecnico-arquitectura",
+            "ordernum": 900,
+            "visibility": true,
+            "idpublication": 3144
+        },
+        "tecnico-widget-personalizado.md": {
+            "title": "Técnico: Widget Personalizado",
+            "title_short": "Técnico: Widget Personalizado",
+            "permalink": "tecnico-widget-personalizado",
+            "ordernum": 910,
+            "visibility": true,
+            "idpublication": 3145
+        },
+        "tecnico-configuraciones.md": {
+            "title": "Técnico: Configuraciones",
+            "title_short": "Técnico: Configuraciones",
+            "permalink": "tecnico-configuraciones",
+            "ordernum": 920,
+            "visibility": true,
+            "idpublication": 3146
+        }
+    },
+    "Dev": {
+        "arquitectura-del-plugin.md": {
+            "title": "Arquitectura del plugin",
+            "title_short": "Arquitectura del plugin",
+            "permalink": "arquitectura-del-plugin",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 4688
+        },
+        "modelreport-el-modelo-de-datos.md": {
+            "title": "ModelReport: El Modelo de datos",
+            "title_short": "ModelReport: Los datos",
+            "permalink": "modelreport-el-modelo-de-datos",
+            "parent": "arquitectura-del-plugin.md",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 4692
+        },
+        "estructura-del-xml.md": {
+            "title": "Estructura del XML",
+            "title_short": "Estructura del XML",
+            "permalink": "estructura-del-xml",
+            "parent": "arquitectura-del-plugin.md",
+            "ordernum": 150,
+            "visibility": true,
+            "idpublication": 4693
+        },
+        "pasar-nuevos-datos-al-informe.md": {
+            "title": "Pasar nuevos datos al informe",
+            "title_short": "Pasar nuevos datos al informe",
+            "permalink": "pasar-nuevos-datos-al-informe",
+            "parent": "arquitectura-del-plugin.md",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 4691
+        },
+        "anadir-nuevos-widgets.md": {
+            "title": "Añadir nuevos Widgets",
+            "title_short": "Añadir nuevos Widgets",
+            "permalink": "anadir-nuevos-widgets",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 4689
+        },
+        "configuraciones-al-imprimir.md": {
+            "title": "Configuraciones al imprimir",
+            "title_short": "Configuraciones al imprimir",
+            "permalink": "configuraciones-al-imprimir",
+            "ordernum": 300,
+            "visibility": true,
+            "idpublication": 4690
+        }
+    }
+}

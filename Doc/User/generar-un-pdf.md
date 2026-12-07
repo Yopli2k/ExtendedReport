@@ -42,7 +42,7 @@ $template = new PDFTemplate($this->user, $this->empresa, [
     'filtros' => $miFiltroObjeto,
 ]);
 ```
-Ver **[28 - Datos adicionales](28-datos-adicionales.md)**.
+Ver **[28 - Datos adicionales](pasar-datos-adicionales-al-informe.md)**.
 
 
 ## ⚡ PDFReport — atajo para controladores
@@ -82,7 +82,7 @@ $report = new PDFReport($this->response, ['filtros' => $miFiltroObjeto]);
 $template->setRenderCfgValue('pageBreakOnRupture', true);
 ```
 
-Ver todas las opciones disponibles en **[32 - Configuración de render](32-configuracion-render.md)**.
+Ver todas las opciones disponibles en **[32 - Configuración de render](tecnico-configuraciones.md)**.
 
 
 ## 📐 Calibrar el diseño

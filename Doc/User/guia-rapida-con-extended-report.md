@@ -130,7 +130,7 @@ if ($report->load($model, 'MiListado')) {
 }
 ```
 
-Consulta **[25 - Generar PDF](25-generar-pdf.md)** para más detalles sobre `PDFTemplate` y `PDFReport`.
+Consulta **[25 - Generar PDF](generar-un-pdf.md)** para más detalles sobre `PDFTemplate` y `PDFReport`.
 
 
 ## 📐 Calibrar coordenadas
